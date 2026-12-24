@@ -1,0 +1,10 @@
+{
+  "description": "Connects Tzaneen families with mortuary care, funeral arrangements, repatriation, tombstones, catering, and funeral cover, with easy WhatsApp and callback enquiries.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
